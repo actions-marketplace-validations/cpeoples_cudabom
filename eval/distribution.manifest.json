@@ -4511,6 +4511,834 @@
       "note": "torch: third-party CUDA-bundling wheel (detection-only) 1.12.1, discovered from PyPI (776.3 MB).",
       "sha256": "9c038662db894a23e49e385df13d47b2a777ffd56d9bcd5b832593fab0a7e286",
       "url": "https://files.pythonhosted.org/packages/ca/74/7342c7f21449557a8263c925071a55081edd7e9b641404cfe31d6fb71d3b/torch-1.12.1-cp310-cp310-manylinux1_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-jax-cuda12-plugin-0.4.30",
+      "kind": "wheel",
+      "note": "jax-cuda12-plugin: third-party CUDA-bundling wheel (detection-only) 0.4.30, discovered from PyPI (14.9 MB).",
+      "sha256": "8021452c32d39fcf7f639caea4529b2091bf36b10a3714b02dd3429ab39435e7",
+      "url": "https://files.pythonhosted.org/packages/65/1c/444f614f974a08a1ed4749c2bc70af341dd59430cc161253d96446361e7f/jax_cuda12_plugin-0.4.30-cp310-cp310-manylinux2014_x86_64.whl"
+    },
+    {
+      "expect": [
+        {
+          "component": "cudnn",
+          "version": "9.10.0.56"
+        }
+      ],
+      "id": "wheel-nvidia-cudnn-cu12-9.10.0.56",
+      "kind": "wheel",
+      "note": "nvidia-cudnn-cu12: official NVIDIA wheel 9.10.0.56, discovered from PyPI (706.8 MB).",
+      "sha256": "21811c3819b45f2c8649489b148ab22b58b1769c5b7c708d44161d624fc9facf",
+      "url": "https://files.pythonhosted.org/packages/58/f0/dc7f2981f957480e022ab2e752305470f06dbca52625f9cf0fdd653e15ec/nvidia_cudnn_cu12-9.10.0.56-py3-none-manylinux_2_27_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-tensorflow-2.8.0",
+      "kind": "wheel",
+      "note": "tensorflow: third-party CUDA-bundling wheel (detection-only) 2.8.0, discovered from PyPI (497.6 MB).",
+      "sha256": "2a520538e77a52fb428acb05e300c960844fd1d2c3918ca8ca14127edba6f83b",
+      "url": "https://files.pythonhosted.org/packages/5f/85/b9e92264b5b4fb3ecc4c6a71f7a046d7b7cf630e1a8a7d87245386fbdd5a/tensorflow-2.8.0-cp310-cp310-manylinux2010_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-torch-1.12.0",
+      "kind": "wheel",
+      "note": "torch: third-party CUDA-bundling wheel (detection-only) 1.12.0, discovered from PyPI (776.3 MB).",
+      "sha256": "3322d33a06e440d715bb214334bd41314c94632d9a2f07d22006bf21da3a2be4",
+      "url": "https://files.pythonhosted.org/packages/52/c2/323619638a1154da0a134297a4cc1c46df4142e9fd553370301937e21fcb/torch-1.12.0-cp310-cp310-manylinux1_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-jax-cuda12-plugin-0.4.29",
+      "kind": "wheel",
+      "note": "jax-cuda12-plugin: third-party CUDA-bundling wheel (detection-only) 0.4.29, discovered from PyPI (14.9 MB).",
+      "sha256": "c0bcb669d4e1503fb8003c43ed9f476b09f4afdc1b62119c70abd701de27e128",
+      "url": "https://files.pythonhosted.org/packages/60/f5/79be8b85f0c786c5a73f8b7b9596a0c3c1da76671296319606cb3da943aa/jax_cuda12_plugin-0.4.29-cp310-cp310-manylinux2014_x86_64.whl"
+    },
+    {
+      "expect": [
+        {
+          "component": "cudnn",
+          "version": "9.9.0.52"
+        }
+      ],
+      "id": "wheel-nvidia-cudnn-cu12-9.9.0.52",
+      "kind": "wheel",
+      "note": "nvidia-cudnn-cu12: official NVIDIA wheel 9.9.0.52, discovered from PyPI (781.4 MB).",
+      "sha256": "bdfc5081008c3f94ef237cffa6a79b6f7cd709e6018d6dfacf5a7fc7b4434b88",
+      "url": "https://files.pythonhosted.org/packages/13/d3/e20e514bf32e770d1aa324bfeac1ba31b3893c934b14ad2fb57437b857c6/nvidia_cudnn_cu12-9.9.0.52-py3-none-manylinux_2_27_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-tensorflow-2.7.4",
+      "kind": "wheel",
+      "note": "tensorflow: third-party CUDA-bundling wheel (detection-only) 2.7.4, discovered from PyPI (495.5 MB).",
+      "sha256": "bcd6dceb935acb8a0cd7ce873ad9e0b9d0001ec13fc34a1c372f171497ad6b36",
+      "url": "https://files.pythonhosted.org/packages/49/dc/2622541cfe99f823bb899ed3dd010d3d3329a425e3223f88b6273a6bc52c/tensorflow-2.7.4-cp37-cp37m-manylinux2010_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-torch-1.11.0",
+      "kind": "wheel",
+      "note": "torch: third-party CUDA-bundling wheel (detection-only) 1.11.0, discovered from PyPI (750.6 MB).",
+      "sha256": "62052b50fffc29ca7afc0c04ef8206b6f1ca9d10629cb543077e12967e8d0398",
+      "url": "https://files.pythonhosted.org/packages/76/96/3fd30662981043ac6fa1dc4f2cf8f5fa5401cc125ff7b7bf1536eae5db28/torch-1.11.0-cp310-cp310-manylinux1_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-jax-cuda12-plugin-0.12.1",
+      "kind": "wheel",
+      "note": "jax-cuda12-plugin: third-party CUDA-bundling wheel (detection-only) 0.12.1, discovered from PyPI (11.8 MB).",
+      "sha256": "0099c2db385c02969531a93b9b775e593227cc615cbcf0333511a5330fa34b91",
+      "url": "https://files.pythonhosted.org/packages/de/20/cb800517633d32b748b15e60c1cb5fc034c567ef93d9e5147f6e214de144/jax_cuda12_plugin-0.12.1-cp312-cp312-manylinux_2_27_x86_64.whl"
+    },
+    {
+      "expect": [
+        {
+          "component": "cudnn",
+          "version": "9.8.0.87"
+        }
+      ],
+      "id": "wheel-nvidia-cudnn-cu12-9.8.0.87",
+      "kind": "wheel",
+      "note": "nvidia-cudnn-cu12: official NVIDIA wheel 9.8.0.87, discovered from PyPI (698.0 MB).",
+      "sha256": "d6b02cd0e3e24aa31d0193a8c39fec239354360d7d81055edddb69f35d53a4c8",
+      "url": "https://files.pythonhosted.org/packages/77/f0/8236c886a061d203e51247aec2b8e3a8f5350178251ab57237daf2140680/nvidia_cudnn_cu12-9.8.0.87-py3-none-manylinux_2_27_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-tensorflow-2.7.3",
+      "kind": "wheel",
+      "note": "tensorflow: third-party CUDA-bundling wheel (detection-only) 2.7.3, discovered from PyPI (495.4 MB).",
+      "sha256": "be1ce6285f10e74e2b35460ae48f4aea1f2d3da98595307298407aff3b17cd99",
+      "url": "https://files.pythonhosted.org/packages/a2/38/c9ad6e80612dd549de57d380fc18890c8018085aba91adb7504e448fc28c/tensorflow-2.7.3-cp37-cp37m-manylinux2010_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-torch-1.10.2",
+      "kind": "wheel",
+      "note": "torch: third-party CUDA-bundling wheel (detection-only) 1.10.2, discovered from PyPI (881.9 MB).",
+      "sha256": "258a0729fb77a3457d5822d84b536057cd119b08049a8d3c41dc3dcdeb48d56e",
+      "url": "https://files.pythonhosted.org/packages/a4/54/81b1c3c574a1ffde54b0c82ed2a37d81395709cdd5f50e59970aeed5d95e/torch-1.10.2-cp36-cp36m-manylinux1_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-jax-cuda12-plugin-0.4.28",
+      "kind": "wheel",
+      "note": "jax-cuda12-plugin: third-party CUDA-bundling wheel (detection-only) 0.4.28, discovered from PyPI (12.4 MB).",
+      "sha256": "c0ea464a46df0b2722226df952e01ee5bbaf8c5bbab0e42390a0d356b96ef620",
+      "url": "https://files.pythonhosted.org/packages/8f/61/b9dab4d0d41107aebb37e30907e9a976d76ef5d87e42ed732b7e222d73bc/jax_cuda12_plugin-0.4.28-cp310-cp310-manylinux2014_x86_64.whl"
+    },
+    {
+      "expect": [
+        {
+          "component": "cudnn",
+          "version": "9.7.1.26"
+        }
+      ],
+      "id": "wheel-nvidia-cudnn-cu12-9.7.1.26",
+      "kind": "wheel",
+      "note": "nvidia-cudnn-cu12: official NVIDIA wheel 9.7.1.26, discovered from PyPI (726.9 MB).",
+      "sha256": "6d011159a158f3cfc47bf851aea79e31bcff60d530b70ef70474c84cac484d07",
+      "url": "https://files.pythonhosted.org/packages/25/dc/dc825c4b1c83b538e207e34f48f86063c88deaa35d46c651c7c181364ba2/nvidia_cudnn_cu12-9.7.1.26-py3-none-manylinux_2_27_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-tensorflow-2.7.2",
+      "kind": "wheel",
+      "note": "tensorflow: third-party CUDA-bundling wheel (detection-only) 2.7.2, discovered from PyPI (495.4 MB).",
+      "sha256": "3c72b8653a539789ef36f8c1ad8266b9e676dff2293f0f7a68d9b26fc77a37f3",
+      "url": "https://files.pythonhosted.org/packages/99/cf/7c4f32b51f043dd11906e78121474cec8a69b985660834dadc2544453cf3/tensorflow-2.7.2-cp37-cp37m-manylinux2010_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-torch-1.10.1",
+      "kind": "wheel",
+      "note": "torch: third-party CUDA-bundling wheel (detection-only) 1.10.1, discovered from PyPI (881.9 MB).",
+      "sha256": "adbb5f292e260e39715d67478823e03e3001db1af5b02c18caa34549dccb421e",
+      "url": "https://files.pythonhosted.org/packages/9a/f5/b76d021f06e50f770d3f6c1a1b50b62a69e587b1f0db7248269c4be21206/torch-1.10.1-cp36-cp36m-manylinux1_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-jax-cuda12-plugin-0.4.27",
+      "kind": "wheel",
+      "note": "jax-cuda12-plugin: third-party CUDA-bundling wheel (detection-only) 0.4.27, discovered from PyPI (12.4 MB).",
+      "sha256": "e0dabce9383df1908fa4a714d25e7bfb32d4b92bdcce981b05edb87c4e671dec",
+      "url": "https://files.pythonhosted.org/packages/30/d2/60b9bf0303a17791e3b05cda6bc68f7cb95b3ea64b27a7aba5fb9549c3c2/jax_cuda12_plugin-0.4.27-cp310-cp310-manylinux2014_x86_64.whl"
+    },
+    {
+      "expect": [
+        {
+          "component": "cudnn",
+          "version": "9.7.0.66"
+        }
+      ],
+      "id": "wheel-nvidia-cudnn-cu12-9.7.0.66",
+      "kind": "wheel",
+      "note": "nvidia-cudnn-cu12: official NVIDIA wheel 9.7.0.66, discovered from PyPI (726.7 MB).",
+      "sha256": "85dcabd71dbf40e16433a9ae3b2a2f013984f7a639ae6e80d30670175fec9ae0",
+      "url": "https://files.pythonhosted.org/packages/4b/6d/afece827c6cb52d8a193e558a69a47012d27c34548450476594a876f9ba7/nvidia_cudnn_cu12-9.7.0.66-py3-none-manylinux_2_27_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-tensorflow-2.7.1",
+      "kind": "wheel",
+      "note": "tensorflow: third-party CUDA-bundling wheel (detection-only) 2.7.1, discovered from PyPI (495.0 MB).",
+      "sha256": "258a1ec62cd78b265c2f2ecc054dcdbfb4bc0ef8bd45cbeb6056cd0534b3b995",
+      "url": "https://files.pythonhosted.org/packages/2d/51/90f38e157a2eda399b7260edb786a05b5396288105d3494bed0d605bda07/tensorflow-2.7.1-cp37-cp37m-manylinux2010_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-torch-1.10.0",
+      "kind": "wheel",
+      "note": "torch: third-party CUDA-bundling wheel (detection-only) 1.10.0, discovered from PyPI (881.9 MB).",
+      "sha256": "56022b0ce94c54e95a2f63fc5a1494feb1fc3d5c7a9b35a62944651d03edef05",
+      "url": "https://files.pythonhosted.org/packages/cc/17/54db9dee74594a65fdd7286b1bddd13627f7554fce726e5324778a50bd93/torch-1.10.0-cp36-cp36m-manylinux1_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-jax-cuda12-plugin-0.4.26",
+      "kind": "wheel",
+      "note": "jax-cuda12-plugin: third-party CUDA-bundling wheel (detection-only) 0.4.26, discovered from PyPI (12.4 MB).",
+      "sha256": "50c958cea070dc9598d4bc4b514c674b6e08123fc70ffeeb3dac0fbed9270322",
+      "url": "https://files.pythonhosted.org/packages/c9/78/56daeea36e2e4470dd1d116131b5cc38e5f7c74e0e57fe4cd7aaf4b1597d/jax_cuda12_plugin-0.4.26-cp310-cp310-manylinux2014_x86_64.whl"
+    },
+    {
+      "expect": [
+        {
+          "component": "cudnn",
+          "version": "9.6.0.74"
+        }
+      ],
+      "id": "wheel-nvidia-cudnn-cu12-9.6.0.74",
+      "kind": "wheel",
+      "note": "nvidia-cudnn-cu12: official NVIDIA wheel 9.6.0.74, discovered from PyPI (508.1 MB).",
+      "sha256": "cb700ea574ba8ffdbf9381fed2cdfa0b1847852c3811fb5f0d998d8d47a1cf1a",
+      "url": "https://files.pythonhosted.org/packages/67/4c/0f18ddce75f2c17cf028d16e067c07f11c421c981b8c2a45c99bc6169af6/nvidia_cudnn_cu12-9.6.0.74-py3-none-manylinux_2_27_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-tensorflow-2.7.0",
+      "kind": "wheel",
+      "note": "tensorflow: third-party CUDA-bundling wheel (detection-only) 2.7.0, discovered from PyPI (489.6 MB).",
+      "sha256": "be0a2e3460dacc4214eedd6484b11e50583cb790ed37c6872378100fcaff1090",
+      "url": "https://files.pythonhosted.org/packages/e8/02/d981f022c0232d692db870501c4198cb9de2d6f00b50ee84e58fa755ca84/tensorflow-2.7.0-cp37-cp37m-manylinux2010_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-torch-1.9.1",
+      "kind": "wheel",
+      "note": "torch: third-party CUDA-bundling wheel (detection-only) 1.9.1, discovered from PyPI (831.4 MB).",
+      "sha256": "06435080ba0a2c8f88b65af0550b973c5aa7771eacd9b17f69057fc7436a8ae2",
+      "url": "https://files.pythonhosted.org/packages/9a/f1/735e39ed0e3877ff02ffe625989bb421747c3dfd256e37ed92ad32c986be/torch-1.9.1-cp36-cp36m-manylinux1_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-jax-cuda12-plugin-0.4.25",
+      "kind": "wheel",
+      "note": "jax-cuda12-plugin: third-party CUDA-bundling wheel (detection-only) 0.4.25, discovered from PyPI (12.4 MB).",
+      "sha256": "7248a827561a3724182d5d784c92dcc4e8a0d93c518d55c06a637f89780e2585",
+      "url": "https://files.pythonhosted.org/packages/ac/8b/f1084d7757acd882c6eea031ca67adec07f6521d4eb0901c6466a1ff5815/jax_cuda12_plugin-0.4.25-cp310-cp310-manylinux2014_x86_64.whl"
+    },
+    {
+      "expect": [
+        {
+          "component": "cudnn",
+          "version": "9.5.1.17"
+        }
+      ],
+      "id": "wheel-nvidia-cudnn-cu12-9.5.1.17",
+      "kind": "wheel",
+      "note": "nvidia-cudnn-cu12: official NVIDIA wheel 9.5.1.17, discovered from PyPI (571.0 MB).",
+      "sha256": "30ac3869f6db17d170e0e556dd6cc5eee02647abc31ca856634d5a40f82c15b2",
+      "url": "https://files.pythonhosted.org/packages/2a/78/4535c9c7f859a64781e43c969a3a7e84c54634e319a996d43ef32ce46f83/nvidia_cudnn_cu12-9.5.1.17-py3-none-manylinux_2_28_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-tensorflow-2.6.5",
+      "kind": "wheel",
+      "note": "tensorflow: third-party CUDA-bundling wheel (detection-only) 2.6.5, discovered from PyPI (464.2 MB).",
+      "sha256": "a3dcb2fa4feb70f745455bd0e4d63df22efa0761901e424be8fac6b068513045",
+      "url": "https://files.pythonhosted.org/packages/4a/78/98d8d21cc2f5ccf533ea14a121088ca95007b1b76be75000e12d55bb113d/tensorflow-2.6.5-cp37-cp37m-manylinux2010_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-torch-1.9.0",
+      "kind": "wheel",
+      "note": "torch: third-party CUDA-bundling wheel (detection-only) 1.9.0, discovered from PyPI (831.4 MB).",
+      "sha256": "3a2d070cf28860d285d4ab156f3954c0c1d12f4c037aa312a7c029227c0d106b",
+      "url": "https://files.pythonhosted.org/packages/a1/1f/a372f2e9f0a54fc479fcee3ac072f8cd5091054e9d7293dd4372338e5277/torch-1.9.0-cp36-cp36m-manylinux1_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-jax-cuda12-plugin-0.4.24",
+      "kind": "wheel",
+      "note": "jax-cuda12-plugin: third-party CUDA-bundling wheel (detection-only) 0.4.24, discovered from PyPI (12.4 MB).",
+      "sha256": "b02b2cc505843f3c8c285a905bcfa47f61d66b05f0bfabe298a6ae921dfdf8db",
+      "url": "https://files.pythonhosted.org/packages/db/42/8299a82673d0c86fd82d96801ddcf731297b2ee7ec37c76716bd8fe64ab0/jax_cuda12_plugin-0.4.24-cp310-cp310-manylinux2014_x86_64.whl"
+    },
+    {
+      "expect": [
+        {
+          "component": "cudnn",
+          "version": "9.5.0.50"
+        }
+      ],
+      "id": "wheel-nvidia-cudnn-cu12-9.5.0.50",
+      "kind": "wheel",
+      "note": "nvidia-cudnn-cu12: official NVIDIA wheel 9.5.0.50, discovered from PyPI (562.9 MB).",
+      "sha256": "518d6cffad7d707871dfb9af667ddb619144f78d85b07f64c1e52449e6da6b9c",
+      "url": "https://files.pythonhosted.org/packages/36/24/50e8018ddf113473dcebbc7c109d2843ec948740f5abed89f1885c9a982e/nvidia_cudnn_cu12-9.5.0.50-py3-none-manylinux2014_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-tensorflow-2.6.4",
+      "kind": "wheel",
+      "note": "tensorflow: third-party CUDA-bundling wheel (detection-only) 2.6.4, discovered from PyPI (464.2 MB).",
+      "sha256": "351f9aa5a49049e66f2a7c3c20de63442e13ada8843df81987892126e2f1459f",
+      "url": "https://files.pythonhosted.org/packages/3d/bc/cb620fe631574bcd8abb97339bd494ea91e311c35a94a9a1582398ee3c77/tensorflow-2.6.4-cp37-cp37m-manylinux2010_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-torch-1.8.1",
+      "kind": "wheel",
+      "note": "torch: third-party CUDA-bundling wheel (detection-only) 1.8.1, discovered from PyPI (804.1 MB).",
+      "sha256": "f23eeb1a48cc39209d986c418ad7e02227eee973da45c0c42d36b1aec72f4940",
+      "url": "https://files.pythonhosted.org/packages/dd/b9/824df420f6abf551e41bbaacbaa0be8321dc104f9f3803051513844dc310/torch-1.8.1-cp36-cp36m-manylinux1_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-jax-cuda12-plugin-0.4.23",
+      "kind": "wheel",
+      "note": "jax-cuda12-plugin: third-party CUDA-bundling wheel (detection-only) 0.4.23, discovered from PyPI (12.3 MB).",
+      "sha256": "e0f1d91689a22a4471ad363973e1506ea31a12ccbd698bc78a494e9b7a60d0ce",
+      "url": "https://files.pythonhosted.org/packages/7a/be/7a61406debc9e372367ff4c54dd92b411f6b206cba00f00383cb054ff86f/jax_cuda12_plugin-0.4.23-cp310-cp310-manylinux2014_x86_64.whl"
+    },
+    {
+      "expect": [
+        {
+          "component": "cudnn",
+          "version": "9.4.0.58"
+        }
+      ],
+      "id": "wheel-nvidia-cudnn-cu12-9.4.0.58",
+      "kind": "wheel",
+      "note": "nvidia-cudnn-cu12: official NVIDIA wheel 9.4.0.58, discovered from PyPI (573.2 MB).",
+      "sha256": "2b891934e9e9bfcce61ce7f123ac3d9fd3a3d21ee9f46426aa7a96a6e9452410",
+      "url": "https://files.pythonhosted.org/packages/24/86/4e17da4a20a80d271aa676c56616ce8ff9d71895a2bb94476d6e273ca35b/nvidia_cudnn_cu12-9.4.0.58-py3-none-manylinux2014_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-tensorflow-2.6.3",
+      "kind": "wheel",
+      "note": "tensorflow: third-party CUDA-bundling wheel (detection-only) 2.6.3, discovered from PyPI (463.8 MB).",
+      "sha256": "70b1cd4732bb5f8d4712ac83a01bd8844e0b09b214a08cbb144f4458f96463cb",
+      "url": "https://files.pythonhosted.org/packages/73/a3/142f73d0e076f5582fd8da29c68af0413bf529933eed09f86a8857fab0d6/tensorflow-2.6.3-cp37-cp37m-manylinux2010_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-torch-1.8.0",
+      "kind": "wheel",
+      "note": "torch: third-party CUDA-bundling wheel (detection-only) 1.8.0, discovered from PyPI (735.5 MB).",
+      "sha256": "78b84115fd03f4587382a38b0da98cdd1827117806c80ebf97843a64213816cc",
+      "url": "https://files.pythonhosted.org/packages/46/99/8b658e5095b9fb02e38ccb7ecc931eb1a03b5160d77148aecf68f8a7eeda/torch-1.8.0-cp36-cp36m-manylinux1_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-jax-cuda12-plugin-0.4.22",
+      "kind": "wheel",
+      "note": "jax-cuda12-plugin: third-party CUDA-bundling wheel (detection-only) 0.4.22, discovered from PyPI (12.3 MB).",
+      "sha256": "dffefaaa899f7a65cd3d7e7fae123ba3a6387af959081f85713efd01ae94f3ac",
+      "url": "https://files.pythonhosted.org/packages/da/f8/e4e0081a87bee00ed42c078178b3d8bfb39c857b043537e3e902ea841700/jax_cuda12_plugin-0.4.22-cp310-cp310-manylinux2014_x86_64.whl"
+    },
+    {
+      "expect": [
+        {
+          "component": "cudnn",
+          "version": "9.3.0.75"
+        }
+      ],
+      "id": "wheel-nvidia-cudnn-cu12-9.3.0.75",
+      "kind": "wheel",
+      "note": "nvidia-cudnn-cu12: official NVIDIA wheel 9.3.0.75, discovered from PyPI (577.2 MB).",
+      "sha256": "9ad9c6929ebb5295eb4a1728024666d1c88283373e265a0c5c883e6f9d5cd76d",
+      "url": "https://files.pythonhosted.org/packages/8e/56/bb5c08a8d401fc1b21a10e9c58907e70e8f18bdfca34b7ecfb87bbcdad63/nvidia_cudnn_cu12-9.3.0.75-py3-none-manylinux2014_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-tensorflow-2.6.2",
+      "kind": "wheel",
+      "note": "tensorflow: third-party CUDA-bundling wheel (detection-only) 2.6.2, discovered from PyPI (458.3 MB).",
+      "sha256": "423e814557ddd1562a01a78925362bb25b47bafd4f840f22dae34033945beffd",
+      "url": "https://files.pythonhosted.org/packages/fe/e2/20b693b5cc699f8116075379d57c4628502f58f96aa759209b77be047882/tensorflow-2.6.2-cp36-cp36m-manylinux2010_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-torch-1.7.1",
+      "kind": "wheel",
+      "note": "torch: third-party CUDA-bundling wheel (detection-only) 1.7.1, discovered from PyPI (776.8 MB).",
+      "sha256": "422e64e98d0e100c360993819d0307e5d56e9517b26135808ad68984d577d75a",
+      "url": "https://files.pythonhosted.org/packages/90/4f/acf48b3a18a8f9223c6616647f0a011a5713a985336088d7c76f3a211374/torch-1.7.1-cp36-cp36m-manylinux1_x86_64.whl"
+    },
+    {
+      "expect": [
+        {
+          "component": "cudnn",
+          "version": "9.2.1.18"
+        }
+      ],
+      "id": "wheel-nvidia-cudnn-cu12-9.2.1.18",
+      "kind": "wheel",
+      "note": "nvidia-cudnn-cu12: official NVIDIA wheel 9.2.1.18, discovered from PyPI (574.6 MB).",
+      "sha256": "e35de4883e44c964ae4591aa473cbdf3638059187178da22b9d7128e6ff31bfc",
+      "url": "https://files.pythonhosted.org/packages/59/87/95c41398be502e7e4fe1a33a83232b0353f1bb3f4d961fecd47e620fa5e3/nvidia_cudnn_cu12-9.2.1.18-py3-none-manylinux2014_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-tensorflow-2.6.1",
+      "kind": "wheel",
+      "note": "tensorflow: third-party CUDA-bundling wheel (detection-only) 2.6.1, discovered from PyPI (458.3 MB).",
+      "sha256": "c2f00e7c874660b1f02efc7c581e96d64da762eb6e784be697e215cdfdb26a20",
+      "url": "https://files.pythonhosted.org/packages/17/af/d657a205f04b376ce63b7e11df809a07b0d2f7e16797c6023428dac084d3/tensorflow-2.6.1-cp36-cp36m-manylinux2010_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-torch-1.7.0",
+      "kind": "wheel",
+      "note": "torch: third-party CUDA-bundling wheel (detection-only) 1.7.0, discovered from PyPI (776.7 MB).",
+      "sha256": "6b0c9b56cb56afe3ecbac79351d21c6f7172dffc7b7daa8c365f660541baf1a5",
+      "url": "https://files.pythonhosted.org/packages/80/2a/58f8078744e0408619c63148f7a2e8e48cf007e4146b74d4bb67c56d161b/torch-1.7.0-cp36-cp36m-manylinux1_x86_64.whl"
+    },
+    {
+      "expect": [
+        {
+          "component": "cudnn",
+          "version": "9.2.0.82"
+        }
+      ],
+      "id": "wheel-nvidia-cudnn-cu12-9.2.0.82",
+      "kind": "wheel",
+      "note": "nvidia-cudnn-cu12: official NVIDIA wheel 9.2.0.82, discovered from PyPI (574.6 MB).",
+      "sha256": "2fd60065ad635e00a10e6dc151905dd8110ccdc926c9a26104d29d467d3ee8b0",
+      "url": "https://files.pythonhosted.org/packages/49/3e/774e7be286248bfa269fca185858b8d50b4d378aeee02d4dc5ee0b64428a/nvidia_cudnn_cu12-9.2.0.82-py3-none-manylinux2014_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-tensorflow-2.6.0",
+      "kind": "wheel",
+      "note": "tensorflow: third-party CUDA-bundling wheel (detection-only) 2.6.0, discovered from PyPI (458.3 MB).",
+      "sha256": "8b5ce09ede0fe45ef100f4dc65cf3f46722194e75139f85d524058315e2ce9fa",
+      "url": "https://files.pythonhosted.org/packages/96/aa/5595fdb37d53f1479597bc64d12cfd2b71c0cc997c46c4297b5bdb80162e/tensorflow-2.6.0-cp36-cp36m-manylinux2010_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-torch-1.6.0",
+      "kind": "wheel",
+      "note": "torch: third-party CUDA-bundling wheel (detection-only) 1.6.0, discovered from PyPI (748.8 MB).",
+      "sha256": "7669f4d923b5758e28b521ea749c795ed67ff24b45ba20296bc8cff706d08df8",
+      "url": "https://files.pythonhosted.org/packages/38/53/914885a93a44b96c0dd1c36f36ff10afe341f091230aad68f7228d61db1e/torch-1.6.0-cp36-cp36m-manylinux1_x86_64.whl"
+    },
+    {
+      "expect": [
+        {
+          "component": "cudnn",
+          "version": "9.1.1.17"
+        }
+      ],
+      "id": "wheel-nvidia-cudnn-cu12-9.1.1.17",
+      "kind": "wheel",
+      "note": "nvidia-cudnn-cu12: official NVIDIA wheel 9.1.1.17, discovered from PyPI (664.8 MB).",
+      "sha256": "a6d280dd0aa2ecf9467eaf06092910f353fa6f129d206380109641da59236007",
+      "url": "https://files.pythonhosted.org/packages/ce/ac/51b2667404244148da02585dfa3a35813edea9208166463b705852718839/nvidia_cudnn_cu12-9.1.1.17-py3-none-manylinux2014_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-tensorflow-2.5.3",
+      "kind": "wheel",
+      "note": "tensorflow: third-party CUDA-bundling wheel (detection-only) 2.5.3, discovered from PyPI (460.3 MB).",
+      "sha256": "19578db9e9b0e05ddbe3925a9b0b0aced0ba1a695b4ce65ac6c951ba6f3f3016",
+      "url": "https://files.pythonhosted.org/packages/97/66/363f6fbcc8d4a727b4a229e7d2722440941ff50021770f45e1b43da20fca/tensorflow-2.5.3-cp37-cp37m-manylinux2010_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-torch-1.5.1",
+      "kind": "wheel",
+      "note": "torch: third-party CUDA-bundling wheel (detection-only) 1.5.1, discovered from PyPI (753.2 MB).",
+      "sha256": "b84fd18fd8216b74a19828433c3beeb1f0d1d29f45dead3be9ed784ae6855966",
+      "url": "https://files.pythonhosted.org/packages/77/0c/c70f85961ad643801e82276087c8d816ae9b3d9119645313232b73840579/torch-1.5.1-cp35-cp35m-manylinux1_x86_64.whl"
+    },
+    {
+      "expect": [
+        {
+          "component": "cudnn",
+          "version": "9.1.0.70"
+        }
+      ],
+      "id": "wheel-nvidia-cudnn-cu12-9.1.0.70",
+      "kind": "wheel",
+      "note": "nvidia-cudnn-cu12: official NVIDIA wheel 9.1.0.70, discovered from PyPI (664.8 MB).",
+      "sha256": "165764f44ef8c61fcdfdfdbe769d687e06374059fbb388b6c89ecb0e28793a6f",
+      "url": "https://files.pythonhosted.org/packages/9f/fd/713452cd72343f682b1c7b9321e23829f00b842ceaedcda96e742ea0b0b3/nvidia_cudnn_cu12-9.1.0.70-py3-none-manylinux2014_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-tensorflow-2.5.2",
+      "kind": "wheel",
+      "note": "tensorflow: third-party CUDA-bundling wheel (detection-only) 2.5.2, discovered from PyPI (454.3 MB).",
+      "sha256": "5d858d8eadbb4d1f123aa4a6bf348045bf08929e586a97c567427cccb6fe9ac9",
+      "url": "https://files.pythonhosted.org/packages/ea/cf/6b9df4d76261fd065abc4fce2926212077bcf5bc4c0d2627e8e1f0df88ba/tensorflow-2.5.2-cp36-cp36m-manylinux2010_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-torch-1.5.0",
+      "kind": "wheel",
+      "note": "torch: third-party CUDA-bundling wheel (detection-only) 1.5.0, discovered from PyPI (752.0 MB).",
+      "sha256": "931b79aed9aba50bf314214be6efaaf7972ea9539a3d63f82622bc5860a1fd81",
+      "url": "https://files.pythonhosted.org/packages/29/2a/7ef31c8057c6679ad0019974dc9f6d0ad9dbd71d45eaa60f2e33f1b2baf8/torch-1.5.0-cp35-cp35m-manylinux1_x86_64.whl"
+    },
+    {
+      "expect": [
+        {
+          "component": "cudnn",
+          "version": "8.9.7.29"
+        }
+      ],
+      "id": "wheel-nvidia-cudnn-cu12-8.9.7.29",
+      "kind": "wheel",
+      "note": "nvidia-cudnn-cu12: official NVIDIA wheel 8.9.7.29, discovered from PyPI (704.7 MB).",
+      "sha256": "adf4f59ed7a1341103822ed8df6e144f4d47ea8b10d9bf0ea0047ba738fd7b02",
+      "url": "https://files.pythonhosted.org/packages/79/fb/8071b1c82db9b38dccbd11dfaa16aaa4b239d2deff5af711d8b01467554f/nvidia_cudnn_cu12-8.9.7.29-py3-none-manylinux1_x86_64.whl"
+    },
+    {
+      "expect": [
+        {
+          "component": "nccl",
+          "version": "2.32.7"
+        }
+      ],
+      "id": "wheel-nvidia-nccl-cu12-2.32.7",
+      "kind": "wheel",
+      "note": "nvidia-nccl-cu12: official NVIDIA wheel 2.32.7, discovered from PyPI (336.6 MB).",
+      "sha256": "bd5afed3ab97da24cfa7986abf061f84cb651f507d6b46ab12a0518f45cf5a4b",
+      "url": "https://files.pythonhosted.org/packages/58/d8/717f6afe377420836199ca3cdb4c22d84ad7fa3ee57753af13a8b1afbb70/nvidia_nccl_cu12-2.32.7-py3-none-manylinux_2_27_x86_64.whl"
+    },
+    {
+      "expect": [
+        {
+          "component": "nccl",
+          "version": "2.32.7"
+        }
+      ],
+      "id": "wheel-nvidia-nccl-cu13-2.32.7",
+      "kind": "wheel",
+      "note": "nvidia-nccl-cu13: official NVIDIA wheel 2.32.7, discovered from PyPI (206.6 MB).",
+      "sha256": "aeb74cd018c1825f5bd5a7c3420a288c648001368b85ac3c5569aa4e7658d4ca",
+      "url": "https://files.pythonhosted.org/packages/f7/c1/dcd3a0487af6ba348626baed686f5eced5e3a78dc76d1bd6570cb0462eaa/nvidia_nccl_cu13-2.32.7-py3-none-manylinux_2_27_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-tensorflow-2.22.0",
+      "kind": "wheel",
+      "note": "tensorflow: third-party CUDA-bundling wheel (detection-only) 2.22.0, discovered from PyPI (635.1 MB).",
+      "sha256": "402c258afcaef360b3fbd658057a36b61726468c663db7263629b8df600b64d3",
+      "url": "https://files.pythonhosted.org/packages/03/b7/f8a1e0150db2f48d9fbf07dee53acbe39276981a9063da1cb3e71b1cee84/tensorflow-2.22.0-cp310-cp310-manylinux_2_27_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-torch-1.4.0",
+      "kind": "wheel",
+      "note": "torch: third-party CUDA-bundling wheel (detection-only) 1.4.0, discovered from PyPI (753.4 MB).",
+      "sha256": "271d4d1e44df6ed57c530f8849b028447c62b8a19b8e8740dd9baa56e7f682c1",
+      "url": "https://files.pythonhosted.org/packages/f6/6a/6c094d561eeee5c640422662bdb5e7291a458e4f6d0cc487fd25dab6e92e/torch-1.4.0-cp27-cp27m-manylinux1_x86_64.whl"
+    },
+    {
+      "expect": [
+        {
+          "component": "cudnn",
+          "version": "8.9.6.50"
+        }
+      ],
+      "id": "wheel-nvidia-cudnn-cu12-8.9.6.50",
+      "kind": "wheel",
+      "note": "nvidia-cudnn-cu12: official NVIDIA wheel 8.9.6.50, discovered from PyPI (704.7 MB).",
+      "sha256": "02fbdf6a9f00ba88da68b275d1f175111cc01bbe2294fb688cd309fd61af8844",
+      "url": "https://files.pythonhosted.org/packages/4e/0b/e1fc837406108250dcbe36592f77d264adc6274770b162a5eb449b127280/nvidia_cudnn_cu12-8.9.6.50-py3-none-manylinux1_x86_64.whl"
+    },
+    {
+      "expect": [
+        {
+          "component": "cudnn",
+          "version": "9.29.0.40"
+        }
+      ],
+      "id": "wheel-nvidia-cudnn-cu13-9.29.0.40",
+      "kind": "wheel",
+      "note": "nvidia-cudnn-cu13: official NVIDIA wheel 9.29.0.40, discovered from PyPI (498.4 MB).",
+      "sha256": "281e8733cf5fa4b43c062d39b4286a053567ac21f786de87a7c1794bd5e92c82",
+      "url": "https://files.pythonhosted.org/packages/b7/93/026d80a7faa58a6df3e2fbefb68f8951362d62d91ef9a7f2cea3d586612f/nvidia_cudnn_cu13-9.29.0.40-py3-none-manylinux_2_27_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-tensorflow-2.5.1",
+      "kind": "wheel",
+      "note": "tensorflow: third-party CUDA-bundling wheel (detection-only) 2.5.1, discovered from PyPI (454.3 MB).",
+      "sha256": "98fa15e14e225be2891c0a42f0be3810001a52887f3cadb0eaec0d20c6dbc4af",
+      "url": "https://files.pythonhosted.org/packages/bc/15/f4c54dd6fbfc9f026551d40521ead110c8639c746e185a8a5243eb9be3d8/tensorflow-2.5.1-cp36-cp36m-manylinux2010_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-torch-1.3.1",
+      "kind": "wheel",
+      "note": "torch: third-party CUDA-bundling wheel (detection-only) 1.3.1, discovered from PyPI (734.6 MB).",
+      "sha256": "d8e1d904a6193ed14a4fed220b00503b2baa576e71471286d1ebba899c851fae",
+      "url": "https://files.pythonhosted.org/packages/60/24/067b6e52dc4f7ea932c159f25e86ece443eb148b35f5b8fcae22fe85155b/torch-1.3.1-cp27-cp27m-manylinux1_x86_64.whl"
+    },
+    {
+      "expect": [
+        {
+          "component": "cutensor",
+          "version": "2.9.0"
+        }
+      ],
+      "id": "wheel-cutensor-cu12-2.9.0",
+      "kind": "wheel",
+      "note": "cutensor-cu12: official NVIDIA wheel 2.9.0, discovered from PyPI (323.1 MB).",
+      "sha256": "a9bef8288204ad0628978d623875c5fa15ec75c6bb6f3b6400eaa56bd508e92a",
+      "url": "https://files.pythonhosted.org/packages/bb/8d/2ba8e3b0021d0d2a05aaa995ad654fe0fd594775948a2df6e72c2c8fcfe5/cutensor_cu12-2.9.0-py3-none-manylinux2014_x86_64.whl"
+    },
+    {
+      "expect": [
+        {
+          "component": "cudnn",
+          "version": "9.29.0.40"
+        }
+      ],
+      "id": "wheel-nvidia-cudnn-cu12-9.29.0.40",
+      "kind": "wheel",
+      "note": "nvidia-cudnn-cu12: official NVIDIA wheel 9.29.0.40, discovered from PyPI (722.4 MB).",
+      "sha256": "d9b9184290e7f9997bcd7ccaef4e992f7f736e0717755bbd6002afac611e97aa",
+      "url": "https://files.pythonhosted.org/packages/b0/d4/61e0dbc4673928440c8be78293ae2eb8c485889d29e71b09cc3041934c59/nvidia_cudnn_cu12-9.29.0.40-py3-none-manylinux_2_27_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-tensorflow-2.5.0",
+      "kind": "wheel",
+      "note": "tensorflow: third-party CUDA-bundling wheel (detection-only) 2.5.0, discovered from PyPI (454.3 MB).",
+      "sha256": "31a3ea994c336fc5a6ba0e6d61f131262b2c6dbff97e2b7473ff6da0cf9383f7",
+      "url": "https://files.pythonhosted.org/packages/ef/17/01bdb5f1e47c1a5b39c58f138189df98e07feccf86935a834505f333ac6e/tensorflow-2.5.0-cp36-cp36m-manylinux2010_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-torch-1.3.0",
+      "kind": "wheel",
+      "note": "torch: third-party CUDA-bundling wheel (detection-only) 1.3.0, discovered from PyPI (773.1 MB).",
+      "sha256": "7499fbc00ebbb04b6a6cc77ba7055b3b93460da87139dd8aeb357c5446a44cf8",
+      "url": "https://files.pythonhosted.org/packages/f9/89/84740770505a7a6f83fc18d992c9e53c981c998d2514b4171bd8a28b5b77/torch-1.3.0-cp27-cp27m-manylinux1_x86_64.whl"
+    },
+    {
+      "expect": [
+        {
+          "component": "cudnn",
+          "version": "8.9.5.30"
+        }
+      ],
+      "id": "wheel-nvidia-cudnn-cu12-8.9.5.30",
+      "kind": "wheel",
+      "note": "nvidia-cudnn-cu12: official NVIDIA wheel 8.9.5.30, discovered from PyPI (701.6 MB).",
+      "sha256": "838631deb4ed4427186ff3b85f15258757bf56014702a6d54104b0b478756b7f",
+      "url": "https://files.pythonhosted.org/packages/2e/24/64b2fd991247361ba174c0a3622cf36d056e4c8245cbae501d1b6b1207ed/nvidia_cudnn_cu12-8.9.5.30-py3-none-manylinux1_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-tensorflow-2.4.4",
+      "kind": "wheel",
+      "note": "tensorflow: third-party CUDA-bundling wheel (detection-only) 2.4.4, discovered from PyPI (394.5 MB).",
+      "sha256": "a2b1a9f3ccbd3d6b51dc5934616d1eab5456e0c2e220a3ba1e587e093928c829",
+      "url": "https://files.pythonhosted.org/packages/2e/6a/762573d0042ba90892184c5f461cb3595e21f26ec4e60a4bbedd16bcaa8d/tensorflow-2.4.4-cp36-cp36m-manylinux2010_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-torch-1.2.0",
+      "kind": "wheel",
+      "note": "torch: third-party CUDA-bundling wheel (detection-only) 1.2.0, discovered from PyPI (748.9 MB).",
+      "sha256": "a8c21f82fd03b67927078ea917040478c3263753fe1906fc19d0f5f0c7d9aa10",
+      "url": "https://files.pythonhosted.org/packages/29/97/54d97bd1892261ceeb11853398730b3fdf1605b15ad2fa9b9a6a51010051/torch-1.2.0-cp27-cp27m-manylinux1_x86_64.whl"
+    },
+    {
+      "expect": [
+        {
+          "component": "cudnn",
+          "version": "8.9.4.25"
+        }
+      ],
+      "id": "wheel-nvidia-cudnn-cu12-8.9.4.25",
+      "kind": "wheel",
+      "note": "nvidia-cudnn-cu12: official NVIDIA wheel 8.9.4.25, discovered from PyPI (720.1 MB).",
+      "sha256": "9f882d5b11753c566fd32427839089eb4f8ba7a58c28446ad359e32c40229723",
+      "url": "https://files.pythonhosted.org/packages/fa/d7/f46bd08337201ec875bda25e29fcb65d26bdc6d0be306dc33fc0b092faa6/nvidia_cudnn_cu12-8.9.4.25-py3-none-manylinux1_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-tensorflow-2.4.3",
+      "kind": "wheel",
+      "note": "tensorflow: third-party CUDA-bundling wheel (detection-only) 2.4.3, discovered from PyPI (394.5 MB).",
+      "sha256": "2d5d8b46f5def930aa9f5ce8a94b2ead8e913ef7ae7232c3790e2056546b3bee",
+      "url": "https://files.pythonhosted.org/packages/d0/1a/ee279cafc900b559df58a91e0921f461c4b3517d3bea66ebf25f1334c57f/tensorflow-2.4.3-cp36-cp36m-manylinux2010_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-torch-1.1.0",
+      "kind": "wheel",
+      "note": "torch: third-party CUDA-bundling wheel (detection-only) 1.1.0, discovered from PyPI (676.9 MB).",
+      "sha256": "f3342d535a3465bd73f30504a16d61d2995618e07b62b94b041b4a5860c1c684",
+      "url": "https://files.pythonhosted.org/packages/1c/9b/26dcfb126b70c7ea1a7c65f313a0f7069cf7a30df47b8d98dcc606ae69e4/torch-1.1.0-cp27-cp27m-manylinux1_x86_64.whl"
+    },
+    {
+      "expect": [
+        {
+          "component": "cudnn",
+          "version": "8.9.2.26"
+        }
+      ],
+      "id": "wheel-nvidia-cudnn-cu12-8.9.2.26",
+      "kind": "wheel",
+      "note": "nvidia-cudnn-cu12: official NVIDIA wheel 8.9.2.26, discovered from PyPI (731.7 MB).",
+      "sha256": "5ccb288774fdfb07a7e7025ffec286971c06d8d7b4fb162525334616d7629ff9",
+      "url": "https://files.pythonhosted.org/packages/ff/74/a2e2be7fb83aaedec84f391f082cf765dfb635e7caa9b49065f73e4835d8/nvidia_cudnn_cu12-8.9.2.26-py3-none-manylinux1_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-tensorflow-2.4.2",
+      "kind": "wheel",
+      "note": "tensorflow: third-party CUDA-bundling wheel (detection-only) 2.4.2, discovered from PyPI (394.4 MB).",
+      "sha256": "e675d4b18ee054eba4a3e4d0b789721cb9e9dc4f5f29e4e9ff3513e08bec0218",
+      "url": "https://files.pythonhosted.org/packages/64/f6/3c4e3e499d98d1cdf3eca9738c1977020287503da15f5c4ad85e91d228c2/tensorflow-2.4.2-cp36-cp36m-manylinux2010_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-torch-1.0.1",
+      "kind": "wheel",
+      "note": "torch: third-party CUDA-bundling wheel (detection-only) 1.0.1, discovered from PyPI (560.1 MB).",
+      "sha256": "743ab46bf82eef8b71042f9423eeef6e2bae0974694f3b3e918a287f69dd693a",
+      "url": "https://files.pythonhosted.org/packages/32/03/58598c909307c476783cd2aeac0bf31c4a007a3dfefdce87dd004c2d0c1f/torch-1.0.1-cp27-cp27m-manylinux1_x86_64.whl"
+    },
+    {
+      "expect": [
+        {
+          "component": "cudnn",
+          "version": "8.9.1.23"
+        }
+      ],
+      "id": "wheel-nvidia-cudnn-cu12-8.9.1.23",
+      "kind": "wheel",
+      "note": "nvidia-cudnn-cu12: official NVIDIA wheel 8.9.1.23, discovered from PyPI (731.5 MB).",
+      "sha256": "84b7b1e62065ab175364f9a14af6e32f0413ed5961280ec6b29f585377247c35",
+      "url": "https://files.pythonhosted.org/packages/f1/0d/41b33232985aac039323eef174231db80e5dd790ac60215fa558487552ac/nvidia_cudnn_cu12-8.9.1.23-py3-none-manylinux1_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-tensorflow-2.4.1",
+      "kind": "wheel",
+      "note": "tensorflow: third-party CUDA-bundling wheel (detection-only) 2.4.1, discovered from PyPI (394.3 MB).",
+      "sha256": "55368ba0bedb513ba0e36a2543a588b5276e9b2ca99fa3232a9a176601a7bab5",
+      "url": "https://files.pythonhosted.org/packages/c2/14/3724e7316a065b79174b10e34471e21ebb6896efbb82f689651584e6f5da/tensorflow-2.4.1-cp36-cp36m-manylinux2010_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-torch-1.0.0",
+      "kind": "wheel",
+      "note": "torch: third-party CUDA-bundling wheel (detection-only) 1.0.0, discovered from PyPI (591.8 MB).",
+      "sha256": "4aadc7124afc431ac6a227a05dc8eff417b6fd8f90fc6c44d514ddfca9a6b474",
+      "url": "https://files.pythonhosted.org/packages/fb/d7/71b982339efc4fff3c622c6fefecddfd3e0b35b60c5f822872d5b806bb71/torch-1.0.0-cp27-cp27m-manylinux1_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-cupy-cuda12x-14.3.0",
+      "kind": "wheel",
+      "note": "cupy-cuda12x: third-party CUDA-bundling wheel (detection-only) 14.3.0, discovered from PyPI (165.6 MB).",
+      "sha256": "b1cf767a12e759796b1834bdbf0d95cff0abce031afc4bfdca9494ef5cc9bcc9",
+      "url": "https://files.pythonhosted.org/packages/86/be/abf0e1a4d628a6292dc9572dfa4af0166137070ecc3efb674b068ce7f2e5/cupy_cuda12x-14.3.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
+    },
+    {
+      "expect": [
+        {
+          "component": "cudnn",
+          "version": "8.9.0.131"
+        }
+      ],
+      "id": "wheel-nvidia-cudnn-cu12-8.9.0.131",
+      "kind": "wheel",
+      "note": "nvidia-cudnn-cu12: official NVIDIA wheel 8.9.0.131, discovered from PyPI (719.6 MB).",
+      "sha256": "2a95c2e0201187509021270f52971435d171e65627a482b9ebdfdde6749ad485",
+      "url": "https://files.pythonhosted.org/packages/b5/7b/220ddecc0f76151741852e5c137be71d55eaf3dc40fb7e3939e0e4510cb4/nvidia_cudnn_cu12-8.9.0.131-py3-none-manylinux1_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-tensorflow-2.4.0",
+      "kind": "wheel",
+      "note": "tensorflow: third-party CUDA-bundling wheel (detection-only) 2.4.0, discovered from PyPI (394.7 MB).",
+      "sha256": "1069f32e9fb51d5a62e93437e0047c712ff97133a322738814c56f49c762557f",
+      "url": "https://files.pythonhosted.org/packages/7a/ce/e76c4e3d2c245f4f20eff1bf9cbcc602109448142881e1f946ba2d7327bb/tensorflow-2.4.0-cp36-cp36m-manylinux2010_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-torch-2.16.0",
+      "kind": "wheel",
+      "note": "torch: third-party CUDA-bundling wheel (detection-only) 2.16.0, discovered from PyPI (547.1 MB).",
+      "sha256": "0e50a896653ab77ee572147f240692a7917c12ee4834c94c83592ef5767cce55",
+      "url": "https://files.pythonhosted.org/packages/1d/a6/920a534c839b3f833af34c9c7f623ece22328ed37a08af1587a1fc805b93/torch-2.16.0-cp311-cp311-manylinux_2_28_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-jax-cuda12-plugin-0.12.2",
+      "kind": "wheel",
+      "note": "jax-cuda12-plugin: third-party CUDA-bundling wheel (detection-only) 0.12.2, discovered from PyPI (13.5 MB).",
+      "sha256": "1c457b4bd380894899b79d419108d3720fa68b3268802fbde2b270d30fb38e58",
+      "url": "https://files.pythonhosted.org/packages/29/b0/ed3dc14274fe8183b479182add93bf0adeae5389813f997921e9321202c8/jax_cuda12_plugin-0.12.2-cp312-cp312-manylinux_2_27_x86_64.whl"
+    },
+    {
+      "expect": [
+        {
+          "component": "cudnn",
+          "version": "8.8.1.3"
+        }
+      ],
+      "id": "wheel-nvidia-cudnn-cu12-8.8.1.3",
+      "kind": "wheel",
+      "note": "nvidia-cudnn-cu12: official NVIDIA wheel 8.8.1.3, discovered from PyPI (718.4 MB).",
+      "sha256": "785d8dca873520dcc23266924f5d92ab376671a51e3d7a1ab018c1e31dd8c109",
+      "url": "https://files.pythonhosted.org/packages/40/64/d472b11ac03f164f6cdea5a0936a6399587d6e8bcc71a7fe94b94b7f4f2a/nvidia_cudnn_cu12-8.8.1.3-py3-none-manylinux1_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-tensorflow-2.22.1",
+      "kind": "wheel",
+      "note": "tensorflow: third-party CUDA-bundling wheel (detection-only) 2.22.1, discovered from PyPI (635.1 MB).",
+      "sha256": "f20d25f2a09a18519191aefafa554bd45e5390f57cfe1c7d4cb5ffcd7d020e87",
+      "url": "https://files.pythonhosted.org/packages/22/f5/03955b82dc628f6e0f9b133eef0121ecfd382244c945f13be8dc2afaf8a6/tensorflow-2.22.1-cp310-cp310-manylinux_2_27_x86_64.whl"
+    },
+    {
+      "expect": [
+        {
+          "component": "cudnn",
+          "version": "8.8.0.121"
+        }
+      ],
+      "id": "wheel-nvidia-cudnn-cu12-8.8.0.121",
+      "kind": "wheel",
+      "note": "nvidia-cudnn-cu12: official NVIDIA wheel 8.8.0.121, discovered from PyPI (718.4 MB).",
+      "sha256": "dfaafa97d0deb59754d38f0120d8ecf3cf19ce8d5c93b7023abc0caf4515519e",
+      "url": "https://files.pythonhosted.org/packages/e4/c4/a875e88d283e7019fd09d7decfda8570c857d0db27e5967a04f479c9ef3d/nvidia_cudnn_cu12-8.8.0.121-py3-none-manylinux1_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-tensorflow-2.3.4",
+      "kind": "wheel",
+      "note": "tensorflow: third-party CUDA-bundling wheel (detection-only) 2.3.4, discovered from PyPI (320.6 MB).",
+      "sha256": "b6d068cbdf53809688d8eff3fb5bea030f350ff7f507035832a743b4efa4094b",
+      "url": "https://files.pythonhosted.org/packages/22/cc/cd629bdca150174f4ef5bacfd25f956d3083b530b87e47c7a3f07807a9b2/tensorflow-2.3.4-cp36-cp36m-manylinux2010_x86_64.whl"
     }
   ],
   "schema_version": 1
